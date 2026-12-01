@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-11-30)
+#### 📰 Tech Brief — latest digest (2026-12-01)
 
-- Simon Willison, on Lenny's Podcast, argues that the core of software engineering still rests on engineers: judging what is worth building, its trade-offs, performance and security. Only the hand-typing of code is fading as coding agents spread.
-- Anthropic's Claude projects are now in beta on Team and Enterprise plans. Each project has a coordinator chat that creates threads, which Claude runs in parallel, and new work carries forward the project's instructions and memory.
-- GitHub deprecated Claude Opus 4.8 (fast) across Copilot on November 30, 2026, after Anthropic ended access to the model. Copilot Enterprise and Business users get the latest Claude Opus model as the suggested alternative.
-- Mistral released Mistral Multimodal Embed (Clipstral), an open-weight 1.2B-parameter model that embeds images, videos and multilingual text in one shared space under Apache 2.0, outperforming larger models in zero-shot image and video retrieval.
-- Cohere explains that an agent harness is the software around a model that coordinates model and tool calls, manages context and task state, and can enforce permissions and log activity.
+- Anthropic published four math papers on lattice-based cryptography, with a Lean formalization; the main paper proposes new strategies against the lattice problems underlying the post-quantum algorithms ML-DSA and ML-KEM.
+- Cloudflare states this research is purely theoretical and does not affect deployed cryptosystems, noting that 73% of human traffic to Cloudflare is already post-quantum encrypted.
+- GitHub will reject OAuth authorization requests whose redirect URI contains a URL fragment starting February 1, 2027, because fragments can be used to intercept authorization codes or tokens; apps with such callbacks should remove the fragment now.
+- Atlan moved its data platform to DuckDB running in-process on Parquet and Apache Iceberg tables in Amazon S3, and replaced StarRocks with an ephemeral-compute DuckDB service at about 40% lower cost.
+- Atlan reports that several of its patches have landed in DuckDB 2.0.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
