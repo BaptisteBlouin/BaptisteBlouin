@@ -76,9 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-11-29)
+#### 📰 Tech Brief — latest digest (2026-11-30)
 
-- A detailed guide explores how `git bisect` automates bug hunting by performing a binary search through a repository commit history to pinpoint the exact commit that introduced a regression.
+- Simon Willison, on Lenny's Podcast, argues that the core of software engineering still rests on engineers: judging what is worth building, its trade-offs, performance and security. Only the hand-typing of code is fading as coding agents spread.
+- Anthropic's Claude projects are now in beta on Team and Enterprise plans. Each project has a coordinator chat that creates threads, which Claude runs in parallel, and new work carries forward the project's instructions and memory.
+- GitHub deprecated Claude Opus 4.8 (fast) across Copilot on November 30, 2026, after Anthropic ended access to the model. Copilot Enterprise and Business users get the latest Claude Opus model as the suggested alternative.
+- Mistral released Mistral Multimodal Embed (Clipstral), an open-weight 1.2B-parameter model that embeds images, videos and multilingual text in one shared space under Apache 2.0, outperforming larger models in zero-shot image and video retrieval.
+- Cohere explains that an agent harness is the software around a model that coordinates model and tool calls, manages context and task state, and can enforce permissions and log activity.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
