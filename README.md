@@ -80,9 +80,9 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 
 - Anthropic published four math papers on lattice-based cryptography, with a Lean formalization; the main paper proposes new strategies against the lattice problems underlying the post-quantum algorithms ML-DSA and ML-KEM.
 - Cloudflare states this research is purely theoretical and does not affect deployed cryptosystems, noting that 73% of human traffic to Cloudflare is already post-quantum encrypted.
+- A Cryptography Incident Review Group, launched by 21 cryptographers including Dan Boneh, Matthew Green and Chris Peikert, will advise on disclosing cryptographic breaks.
 - GitHub will reject OAuth authorization requests whose redirect URI contains a URL fragment starting February 1, 2027, because fragments can be used to intercept authorization codes or tokens; apps with such callbacks should remove the fragment now.
-- Atlan moved its data platform to DuckDB running in-process on Parquet and Apache Iceberg tables in Amazon S3, and replaced StarRocks with an ephemeral-compute DuckDB service at about 40% lower cost.
-- Atlan reports that several of its patches have landed in DuckDB 2.0.
+- A preparedness playbook for a possible RSA break prioritizes channels where RSA carried secrets (static-RSA TLS 1.2, RSA-wrapped data keys), then signing keys, and recommends hybrid ML-KEM key exchange and Ed25519 or ECDSA certificates; no RSA-2048 break had been published as of November 29.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
