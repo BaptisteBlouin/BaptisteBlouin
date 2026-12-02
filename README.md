@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-01)
+#### 📰 Tech Brief — latest digest (2026-12-02)
 
-- Anthropic published four math papers on lattice-based cryptography, with a Lean formalization; the main paper proposes new strategies against the lattice problems underlying the post-quantum algorithms ML-DSA and ML-KEM.
-- Cloudflare states this research is purely theoretical and does not affect deployed cryptosystems, noting that 73% of human traffic to Cloudflare is already post-quantum encrypted.
-- A Cryptography Incident Review Group, launched by 21 cryptographers including Dan Boneh, Matthew Green and Chris Peikert, will advise on disclosing cryptographic breaks.
-- GitHub will reject OAuth authorization requests whose redirect URI contains a URL fragment starting February 1, 2027, because fragments can be used to intercept authorization codes or tokens; apps with such callbacks should remove the fragment now.
-- A preparedness playbook for a possible RSA break prioritizes channels where RSA carried secrets (static-RSA TLS 1.2, RSA-wrapped data keys), then signing keys, and recommends hybrid ML-KEM key exchange and Ed25519 or ECDSA certificates; no RSA-2048 break had been published as of November 29.
+- Amazon released Ergo, a 1.1T-parameter open-weights model using 55B parameters per token with up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index, the highest among US open-weights models in its comparison and just behind Kimi K3.1 Pro.
+- Ergo matches GPT-6.1 Terra at medium reasoning on the overall index, but produces about 139K output tokens per task versus about 11K for Terra.
+- AWS advertises more than 400 output tokens per second on Trainium3 for Ergo, priced at $1 per million input tokens and $3 per million output tokens on Bedrock.
+- A limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR, a disaggregated inference setup with an SRAM-based chip.
+- FrontierCS 2 is a benchmark of 48 open-ended R&D tasks across 13 CS domains, each built from a published paper with its key contribution removed. Agents get five hours and one shot to beat the authors' code on held-out workloads.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
