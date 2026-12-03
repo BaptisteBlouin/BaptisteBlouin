@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-02)
+#### 📰 Tech Brief — latest digest (2026-12-03)
 
-- Amazon released Ergo, a 1.1T-parameter open-weights model using 55B parameters per token with up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index, the highest among US open-weights models in its comparison and just behind Kimi K3.1 Pro.
-- Ergo matches GPT-6.1 Terra at medium reasoning on the overall index, but produces about 139K output tokens per task versus about 11K for Terra.
-- AWS advertises more than 400 output tokens per second on Trainium3 for Ergo, priced at $1 per million input tokens and $3 per million output tokens on Bedrock.
-- A limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR, a disaggregated inference setup with an SRAM-based chip.
-- FrontierCS 2 is a benchmark of 48 open-ended R&D tasks across 13 CS domains, each built from a published paper with its key contribution removed. Agents get five hours and one shot to beat the authors' code on held-out workloads.
+- The NSA has told owners and vendors of US national security systems to accelerate their move to post-quantum cryptography "immediately," citing discoveries that frontier AI labs disclosed privately about cryptography in use today.
+- The warning landed right after Anthropic's CIRG lattice cryptography paper, though Cloudflare CEO Matthew Prince said the two are unrelated.
+- Prince said Cloudflare was briefed on something significant and urged encrypted systems to move to post-quantum standards, which he suggested might more fittingly be called "post-AI" standards.
+- The move follows a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on the transition to post-quantum cryptography.
+- Hugging Face published VisionPsy2, a post on pushing the sub-1B-parameter frontier for on-device vision-language models, built on Qwen3.5-0.8B.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
