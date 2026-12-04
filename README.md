@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-03)
+#### 📰 Tech Brief — latest digest (2026-12-04)
 
-- The NSA has told owners and vendors of US national security systems to accelerate their move to post-quantum cryptography "immediately," citing discoveries that frontier AI labs disclosed privately about cryptography in use today.
-- The warning landed right after Anthropic's CIRG lattice cryptography paper, though Cloudflare CEO Matthew Prince said the two are unrelated.
-- Prince said Cloudflare was briefed on something significant and urged encrypted systems to move to post-quantum standards, which he suggested might more fittingly be called "post-AI" standards.
-- The move follows a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on the transition to post-quantum cryptography.
-- Hugging Face published VisionPsy2, a post on pushing the sub-1B-parameter frontier for on-device vision-language models, built on Qwen3.5-0.8B.
+- Cognition raised more than $3B at a $78B valuation, up from $48B in September; its annualized revenue run rate rose from nearly $900M to over $1.4B and daily merged Devin PRs rose 95%.
+- Baseten raised $3B at $30B in two tranches, and says its annualized run rate tripled since its last raise.
+- Amazon describes Trainium4 as delivering full value for 4-bit AI, and says AI agents ran hundreds of power-optimization experiments in parallel, cutting a months-long chip tuning task to under a week.
+- Copilot server-to-server authentication is now generally available: services built with the Copilot SDK can use short-lived GitHub App installation tokens, with usage billed to the organization where the app is installed.
+- Copilot code review now adds dependency vulnerability and license compliance scans in public preview, flagging risky packages in the pull request that adds them.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
