@@ -81,8 +81,8 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 - Cognition raised more than $3B at a $78B valuation, up from $48B in September; its annualized revenue run rate rose from nearly $900M to over $1.4B and daily merged Devin PRs rose 95%.
 - Baseten raised $3B at $30B in two tranches, and says its annualized run rate tripled since its last raise.
 - Amazon describes Trainium4 as delivering full value for 4-bit AI, and says AI agents ran hundreds of power-optimization experiments in parallel, cutting a months-long chip tuning task to under a week.
-- Copilot server-to-server authentication is now generally available: services built with the Copilot SDK can use short-lived GitHub App installation tokens, with usage billed to the organization where the app is installed.
-- Copilot code review now adds dependency vulnerability and license compliance scans in public preview, flagging risky packages in the pull request that adds them.
+- MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window, live in its API at $0.80 per million input tokens.
+- Amazon's Chronos-3 is a time series foundation model that can be steered with natural language; the Chronos family has been downloaded more than 1.3 billion times from Hugging Face.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
