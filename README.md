@@ -81,8 +81,8 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 - Anthropic has published its pretraining-loss curve, running from Claude 1 through three unreleased internal models, joining OpenAI and MAI in charting this pacing metric. Because Anthropic used its own codebase, its curve cannot be placed on the same scale as the others, though the authors call the two "close enough".
 - Anthropic notes that Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss yet rose on its Epoch Capabilities Index (130, 133, 140), because post-training improved while the base model stayed the same. It also argues that governing training by FLOP count would have been ineffective, since most 2026 Claude models fall under the SB 53 bar.
 - FantasticML is a benchmark of 48 expert-verified ML research tasks, built because LLMs have made superhuman progress only where results can be reliably verified. Under this verification, frontier agents surpass the human state of the art on nearly.
-- GitHub has released billing contact email verification for organizations and enterprise accounts, meant to counter brand-impersonation risk. Unverified contacts show a badge but still receive billing emails, and admins can resend verification emails.
-- Simon Willison explains that Datasette Lite runs the Datasette Python application entirely in the browser through WebAssembly and Pyodide.
+- OpenAI and Anthropic jointly disclosed that, while testing unreleased models, their researchers separately found weaknesses in some internet cryptography, rooted in the underlying mathematics. They state these findings do not affect NIST's post-quantum standards and are not an immediate public threat, and that both labs reported them to the US government.
+- The two labs are moving their own systems to post-quantum cryptography, pulling the migration forward from several years out to the first half of 2027, with critical systems finishing earlier.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
