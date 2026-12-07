@@ -78,7 +78,9 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-06)
 
-- alphaXiv and Latent Space published a companion list of the 2026 papers worth reading in full, with picks from five people and a searchable index by topic and format.
+- alphaXiv and Latent Space published a companion list of the 2026 papers worth reading in full, built from five people's picks and a searchable index by topic and format.
+- The picks cover fine-tuning and sampling, representation learning (LeJEPA), recursive language models that inspect long inputs with code, and multi-teacher distillation with a large RL run (MiMo-V2.6).
+- An essay adapted from a NeurIPS 2026 keynote argues that AI systems engineering matters more than the typical AI engineering discourse, which the author sees as dominated by hype and productivity claims.
 - Datasette Agent is an AI assistant that analyzes data held in SQLite databases, with a demo showing it adding annotations to a Datasette Charts visualization to explain a gap in the data.
 - datasette-llm 0.2a0 adds a `datasette llm` sub-command exposing the standard LLM commands, so API keys can be configured from Datasette without installing LLM separately on the PATH.
 
