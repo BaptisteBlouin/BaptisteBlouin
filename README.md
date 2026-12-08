@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-06)
+#### 📰 Tech Brief — latest digest (2026-12-07)
 
-- alphaXiv and Latent Space published a companion list of the 2026 papers worth reading in full, built from five people's picks and a searchable index by topic and format.
-- The picks cover fine-tuning and sampling, representation learning (LeJEPA), recursive language models that inspect long inputs with code, and multi-teacher distillation with a large RL run (MiMo-V2.6).
-- An essay adapted from a NeurIPS 2026 keynote argues that AI systems engineering matters more than the typical AI engineering discourse, which the author sees as dominated by hype and productivity claims.
-- Datasette Agent is an AI assistant that analyzes data held in SQLite databases, with a demo showing it adding annotations to a Datasette Charts visualization to explain a gap in the data.
-- datasette-llm 0.2a0 adds a `datasette llm` sub-command exposing the standard LLM commands, so API keys can be configured from Datasette without installing LLM separately on the PATH.
+- LLM-generated UI designs show recurring tells, such as monospace ALL CAPS sub-headings, copy that leaks context like "All files processed locally in your browser", and "fingernail" cards with colored curved top borders. A community Gist lists these smells so they can be spotted and avoided.
+- Cohere released Transcribe 2 and Transcribe 2 Nano, open-weight speech-to-text models under Apache 2.0, claiming the most accurate open-weight model on the Open ASR Leaderboard, with word-level timestamps, automatic language detection and verbatim or clean transcripts. A builder used Claude to make a live-transcription web app against both models, with the full model at 4.32GB and Nano at 933MB.
+- GitHub Copilot Fusion is generally available on all Copilot plans; it ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost per task of Claude Code with Opus 5.5 (max), and reaches a 71.2% resolution rate on Terminal-Bench 4.1 at 57% to 88% lower cost than Opus 5.5 and Fable 5.2.
+- Freehand is a general-purpose agent harness that gives a model a shell, its own memory and a meter, and lets the model decide the rest; Microsoft reports it outscores first-party harnesses and runs fastest on average.
+- A Claude Code harness built from a saved plan, project rules, hooks, a stop hook, a verifier subagent and human acceptance was compared once against plan mode: it left no untranslated routes but took about 6.5 hours and roughly 9 million tokens versus 4 hours and 5 million, so it suits repetitive cross-file changes more than small tasks.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
