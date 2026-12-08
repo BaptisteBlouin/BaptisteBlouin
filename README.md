@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-07)
+#### 📰 Tech Brief — latest digest (2026-12-08)
 
-- LLM-generated UI designs show recurring tells, such as monospace ALL CAPS sub-headings, copy that leaks context like "All files processed locally in your browser", and "fingernail" cards with colored curved top borders. A community Gist lists these smells so they can be spotted and avoided.
-- Cohere released Transcribe 2 and Transcribe 2 Nano, open-weight speech-to-text models under Apache 2.0, claiming the most accurate open-weight model on the Open ASR Leaderboard, with word-level timestamps, automatic language detection and verbatim or clean transcripts. A builder used Claude to make a live-transcription web app against both models, with the full model at 4.32GB and Nano at 933MB.
-- GitHub Copilot Fusion is generally available on all Copilot plans; it ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost per task of Claude Code with Opus 5.5 (max), and reaches a 71.2% resolution rate on Terminal-Bench 4.1 at 57% to 88% lower cost than Opus 5.5 and Fable 5.2.
-- Freehand is a general-purpose agent harness that gives a model a shell, its own memory and a meter, and lets the model decide the rest; Microsoft reports it outscores first-party harnesses and runs fastest on average.
-- A Claude Code harness built from a saved plan, project rules, hooks, a stop hook, a verifier subagent and human acceptance was compared once against plan mode: it left no untranslated routes but took about 6.5 hours and roughly 9 million tokens versus 4 hours and 5 million, so it suits repetitive cross-file changes more than small tasks.
+- NeurIPS 2026 is underway in Sydney with 30,709 main-track submissions, up 42% from last year. A latent.space episode collected the picks of several researchers for standout papers, including Recursive Language Models, where the model gets a REPL and can write code to inspect long inputs and call itself on smaller pieces.
+- Other papers highlighted include Finetuning with Sampling, which adapts expert examples to look more like the model's own outputs before supervised fine-tuning, and LeJEPA, which learns representations by predicting one view of an input from another in embedding space with a Gaussian target distribution.
+- Simon Willison's LLM CLI gained reasoning support, displaying reasoning tokens as grey text on stderr and making them available via the Python API, both introduced in LLM 0.32.
+- The new `llm openai endpoint` command runs prompts against any OpenAI-compatible API endpoint, for example a local llama-server, and can be run without installation via uvx.
+- Hugging Face will rotate SSH host keys for hf.co, ssh.hf.space and ssh.hf.jobs on December 9, 2026 at 09:00 UTC, adding post-quantum host keys.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
