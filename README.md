@@ -78,11 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-08)
 
-- NeurIPS 2026 is underway in Sydney with 30,709 main-track submissions, up 42% from last year. A latent.space episode collected the picks of several researchers for standout papers, including Recursive Language Models, where the model gets a REPL and can write code to inspect long inputs and call itself on smaller pieces.
-- Other papers highlighted include Finetuning with Sampling, which adapts expert examples to look more like the model's own outputs before supervised fine-tuning, and LeJEPA, which learns representations by predicting one view of an input from another in embedding space with a Gaussian target distribution.
-- Simon Willison's LLM CLI gained reasoning support, displaying reasoning tokens as grey text on stderr and making them available via the Python API, both introduced in LLM 0.32.
-- The new `llm openai endpoint` command runs prompts against any OpenAI-compatible API endpoint, for example a local llama-server, and can be run without installation via uvx.
-- Hugging Face will rotate SSH host keys for hf.co, ssh.hf.space and ssh.hf.jobs on December 9, 2026 at 09:00 UTC, adding post-quantum host keys.
+- NeurIPS 2026 is underway in Sydney with 30,709 main-track submissions, up 42% from last year. A latent.space episode collected the picks of several researchers for standout papers, including Recursive Language Models, where the model gets a REPL and can write code to inspect long inputs and call itself on smaller pieces. Other highlighted papers include Finetuning with Sampling, which adapts expert examples to look more like the model's own outputs before supervised fine-tuning, and LeJEPA, which learns representations by predicting one view of an input from another in embedding space with a Gaussian target distribution.
+- Anthropic's Usage Policy will now prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.
+- Vega, from Niantic Spatial (a Niantic spinout), turns photos and sensor data into an accurate 3D map of the real world much faster than before, aimed at helping machines navigate physical space.
+- Nano Banana 3 from Google DeepMind isolates individual objects for editing while the rest of the scene stays intact, adds transparent backgrounds, more consistent characters, and edits that hold over many turns.
+- Meta's Mini-Frontier-Lab is a benchmark of 29 tasks testing whether AI agents can do the work of training language models, from training to serving.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
