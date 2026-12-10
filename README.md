@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-08)
+#### 📰 Tech Brief — latest digest (2026-12-09)
 
-- NeurIPS 2026 is underway in Sydney with 30,709 main-track submissions, up 42% from last year. A latent.space episode collected the picks of several researchers for standout papers, including Recursive Language Models, where the model gets a REPL and can write code to inspect long inputs and call itself on smaller pieces. Other highlighted papers include Finetuning with Sampling, which adapts expert examples to look more like the model's own outputs before supervised fine-tuning, and LeJEPA, which learns representations by predicting one view of an input from another in embedding space with a Gaussian target distribution.
-- Anthropic's Usage Policy will now prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.
-- Vega, from Niantic Spatial (a Niantic spinout), turns photos and sensor data into an accurate 3D map of the real world much faster than before, aimed at helping machines navigate physical space.
-- Nano Banana 3 from Google DeepMind isolates individual objects for editing while the rest of the scene stays intact, adds transparent backgrounds, more consistent characters, and edits that hold over many turns.
-- Meta's Mini-Frontier-Lab is a benchmark of 29 tasks testing whether AI agents can do the work of training language models, from training to serving.
+- Datasette 1.0a48 adds a table filter form with autocomplete against foreign keys and common values, an improved UI for creating restricted API tokens, and lets users with the trust-query permission create trusted stored queries through the web UI. It also supports drag-and-drop import of CSV, TSV or JSON files onto a database or table page, and configurable CORS for a specific list of domains.
+- Simon Willison's Datasette Advent video covers the Datasette 1.0 alpha JSON API for reading and modifying data, with a new interface for creating API keys that act on your behalf using all or a subset of your account's permissions.
+- dbshare.town, by Alex Garcia, publishes SQLite databases directly on a Bluesky AT Protocol PDS, with private databases supported through the Spaces mechanism, which entered public beta on December 1.
+- Parquet on S3 benchmarks: querying compressed Parquet files is 10-100x faster than querying raw JSON logs, but high-cardinality strings inflate file sizes and slow queries, so Parquet is a cost-effective log store mainly for low-cardinality data.
+- Google DeepMind's Nano Banana 3 is an image model built for precise editing: it isolates single objects, splits a flat image into editable layers, creates transparent backgrounds, and upscales up to 8K, rolling out in the Gemini app, Google Search and the Gemini API. On Arena it moves from #10 to #2 for multi-image edits, behind GPT Image 2.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
