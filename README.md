@@ -78,8 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-11)
 
-- Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patch. If you parse JSON from untrusted sources, the advice is to act now: remove orjson or switch to the meteorjson fork, and check whether your dependencies pull it in. Dependents named include vLLM, AutoGPT, Streamlit and DSPy.
-- sqlite-utils 4.3 adds CLI support for creating and updating migration files: `create-table` and `add-column` accept `--record` to write the change into a migrations.py file instead of applying it, and `sqlite-utils migrate` then applies those migrations to a database. Migrations were added to sqlite-utils in version 4 in July, and the accompanying video demonstrates the workflow.
+- Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patch. If you parse JSON from untrusted sources, remove orjson or switch to the meteorjson fork, and check whether your dependencies pull it in. Dependents named include vLLM, AutoGPT, Streamlit and DSPy.
+- Apache patched a critical mod_http2 heap corruption flaw, CVE-2026-137827, affecting versions 2.4.17 through 2.4.71. Servers are exposed only when HTTP/2 is enabled and reverse DNS lookups run; version 2.4.72 fixes it along with 13 other bugs, and no workaround or public exploit exists.
+- Palo Alto Networks reports active exploitation of CVE-2026-0342, a high-severity PAN-OS SAML signature validation flaw enabling denial of service or unauthorized internal requests, and advises applying the fixed versions or mitigations.
+- Microsoft released fixes on December 8 for CVE-2026-142748, a critical ASP.NET runtime compilation remote code execution flaw.
+- Microsoft Threat Intelligence describes a ClickFix campaign against crypto users that installs a malicious Chrome, Edge, Brave and Opera extension and abuses the OpenCode AI coding agent to steal browser cookies; an hourly scheduled task reinstalls the components, so removal means deleting the extension, task runner and scheduled task.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
