@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-11)
+#### 📰 Tech Brief — latest digest (2026-12-12)
 
-- Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patch. If you parse JSON from untrusted sources, remove orjson or switch to the meteorjson fork, and check whether your dependencies pull it in. Dependents named include vLLM, AutoGPT, Streamlit and DSPy.
-- Apache patched a critical mod_http2 heap corruption flaw, CVE-2026-137827, affecting versions 2.4.17 through 2.4.71. Servers are exposed only when HTTP/2 is enabled and reverse DNS lookups run; version 2.4.72 fixes it along with 13 other bugs, and no workaround or public exploit exists.
-- Palo Alto Networks reports active exploitation of CVE-2026-0342, a high-severity PAN-OS SAML signature validation flaw enabling denial of service or unauthorized internal requests, and advises applying the fixed versions or mitigations.
-- Microsoft released fixes on December 8 for CVE-2026-142748, a critical ASP.NET runtime compilation remote code execution flaw.
-- Microsoft Threat Intelligence describes a ClickFix campaign against crypto users that installs a malicious Chrome, Edge, Brave and Opera extension and abuses the OpenCode AI coding agent to steal browser cookies; an hourly scheduled task reinstalls the components, so removal means deleting the extension, task runner and scheduled task.
+- OpenAI released GPT-6.3 Astra, which its launch coverage describes as smarter, about 3x cheaper per task, with native audio and video understanding and a new Persistent Mode. On OpenAI's KernelGen 1P benchmark, switching from max effort to persistent mode raised the score from 60.8% to 76.5%.
+- GPT-6.3 Astra is now generally available in GitHub Copilot for Pro+, Max, Business and Enterprise users, aimed at agentic coding, long-running tasks and terminal work. In early testing it matched or beat GPT-6.2 Astra on terminal tasks with fewer tokens and steps, and it caught nearly twice as many real issues in code review as GPT-6.1 Sol. It is billed at provider list pricing under usage-based billing.
+- The datasette-graphql plugin adds a GraphQL endpoint to Datasette and, through Datasette Agent, AI assistance for building GraphQL queries, demonstrated with GPT-6.3 Astra.
+- The TRACE Act, introduced in Congress, would require uploaders of covered models to show government ID and would require downloaders to give their name, country, affiliation, verified email and phone number, including when pulling weights from the command line.
+- Coverage of the bill notes that the foundation-model threshold is based on total parameters, so quantization and mixture-of-experts routing would not reduce the count.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
