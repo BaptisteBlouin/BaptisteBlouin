@@ -80,9 +80,9 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 
 - OpenAI released GPT-6.3 Astra, which its launch coverage describes as smarter, about 3x cheaper per task, with native audio and video understanding and a new Persistent Mode. On OpenAI's KernelGen 1P benchmark, switching from max effort to persistent mode raised the score from 60.8% to 76.5%.
 - GPT-6.3 Astra is now generally available in GitHub Copilot for Pro+, Max, Business and Enterprise users, aimed at agentic coding, long-running tasks and terminal work. In early testing it matched or beat GPT-6.2 Astra on terminal tasks with fewer tokens and steps, and it caught nearly twice as many real issues in code review as GPT-6.1 Sol. It is billed at provider list pricing under usage-based billing.
+- Decision models are in public preview across the Copilot SDK and all clients, answering structured yes/no, multiple-choice and scoring questions with per-answer probabilities in a single pass, without a full chat turn. The decisions.ask RPC asks up to 32 questions over shared context, and models such as gpt-6-luna-decisions are discoverable via models.list.
+- Sebastian Raschka analyses how US and Chinese LLM labs build on each other's architectural ideas, covering open-weight and proprietary models and European models, while leaving out training techniques.
 - The datasette-graphql plugin adds a GraphQL endpoint to Datasette and, through Datasette Agent, AI assistance for building GraphQL queries, demonstrated with GPT-6.3 Astra.
-- The TRACE Act, introduced in Congress, would require uploaders of covered models to show government ID and would require downloaders to give their name, country, affiliation, verified email and phone number, including when pulling weights from the command line.
-- Coverage of the bill notes that the foundation-model threshold is based on total parameters, so quantization and mixture-of-experts routing would not reduce the count.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
