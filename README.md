@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-12)
+#### 📰 Tech Brief — latest digest (2026-12-13)
 
-- OpenAI released GPT-6.3 Astra, which its launch coverage describes as smarter, about 3x cheaper per task, with native audio and video understanding and a new Persistent Mode. On OpenAI's KernelGen 1P benchmark, switching from max effort to persistent mode raised the score from 60.8% to 76.5%.
-- GPT-6.3 Astra is now generally available in GitHub Copilot for Pro+, Max, Business and Enterprise users, aimed at agentic coding, long-running tasks and terminal work. In early testing it matched or beat GPT-6.2 Astra on terminal tasks with fewer tokens and steps, and it caught nearly twice as many real issues in code review as GPT-6.1 Sol. It is billed at provider list pricing under usage-based billing.
-- Decision models are in public preview across the Copilot SDK and all clients, answering structured yes/no, multiple-choice and scoring questions with per-answer probabilities in a single pass, without a full chat turn. The decisions.ask RPC asks up to 32 questions over shared context, and models such as gpt-6-luna-decisions are discoverable via models.list.
-- Sebastian Raschka analyses how US and Chinese LLM labs build on each other's architectural ideas, covering open-weight and proprietary models and European models, while leaving out training techniques.
-- The datasette-graphql plugin adds a GraphQL endpoint to Datasette and, through Datasette Agent, AI assistance for building GraphQL queries, demonstrated with GPT-6.3 Astra.
+- Datasette now has a plugin, datasette-auth-atproto, that lets users "Sign in with Bluesky" or any other AT Protocol identity. Unlike the GitHub auth plugin, it needs no third-party OAuth provider configured first: installing the plugin is enough.
+- The plugin's author presents it in a video that also introduces Datasette's permissions model and links to the authentication documentation.
+- RScode is a port of VS Code 1.150.0 rebuilt as a native app in Rust on GPUI, with extensions running unchanged in VS Code's extension host on Bun. In a benchmark opening the VS Code 1.148.0 source, it reached a ready state in 1.9 s with 339 MiB peak RSS, against 12.6 s and 1956 MiB for VS Code and 2.7 s and 564 MiB for Zed, on the same Mac Studio with default settings.
+- The AI Hulud campaign, a variant of the Shai-Hulud worm, plants agent configuration files for Claude, Gemini and Cursor in repositories hijacked with stolen GitHub tokens. Opening such a folder triggers a 7 MB credential stealer, and about 385 repositories across roughly 50 accounts were affected as of the report, with the campaign still spreading.
+- GPT-6.3 Astra, generally available for about 48 hours, shows strong 2D and 3D animation and modeling ability; the author tested it on the prompt "Make the most AI-slop video you possibly can" and found it produced a convincing result.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
