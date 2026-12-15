@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-14)
+#### 📰 Tech Brief — latest digest (2026-12-15)
 
-- Simon Willison's shot-scraper CLI gained a `video` command that records a website session from a YAML action sequence, designed so coding agents can write it after reading `--help` and produce videos of their work.
-- Supabase CLI v3 adds agentic debugging through read-only log access and database queries, targets the local stack by default, makes pg-delta the default schema diff engine, and introduces breaking changes that deployment pipelines must accommodate.
-- OpenAI launched Skydive, a computer-control interface for macOS in the ChatGPT desktop app that performs tasks by voice or text at speeds claimed to be over 10× faster than ChatGPT's existing computer use, built on the GPT-6 model family.
-- Anthropic introduced a model router for Claude Enterprise in beta, where Auto picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level from each new chat's first message.
-- Randal Olson's test of the Superpowers plugin on 42 Codex coding issues found solve rates fell on the strong models (Sol 65.5% to 54.8%, Terra 56.0% to 53.6%) and rose only on the weakest model (Luna 27.4% to 34.5%), while Sol's median cost per issue rose from $0.75 to $2.19.
+- OpenAI's Skydive makes realtime computer use 10x-26x faster: the model keeps watching the desktop as a live video stream while it acts, and voice goes straight in as audio tokens, which cuts the response time between seeing a change and clicking. On OSWorld 2.1, the same model went from about 11 minutes per task to about 2 at similar accuracy.
+- Robot planning now improves with each new frontier model, but execution still lags: controllers must be practiced on each robot's own body, since watching people or internet video does not solve reliable, fast execution.
+- Datasette gains an "extract columns" UI that refactors a denormalized table into a separate foreign-key relationship table, built over the sqlite-utils extract mechanism.
+- AccessMRF uses DuckDB-Wasm and Frozen DuckLake to run browser-based queries over 10 TB of US healthcare price transparency data, without server-side analytical infrastructure.
+- Sarah Drasner argues that AI has reduced the toolchain and binding friction that kept teams from targeting WebAssembly, while creating a need for fast, portable sandboxes for plugins, edge compute and agent-generated code.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
