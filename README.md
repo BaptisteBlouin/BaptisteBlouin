@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-13)
+#### 📰 Tech Brief — latest digest (2026-12-14)
 
-- Datasette now has a plugin, datasette-auth-atproto, that lets users "Sign in with Bluesky" or any other AT Protocol identity. Unlike the GitHub auth plugin, it needs no third-party OAuth provider configured first: installing the plugin is enough.
-- The plugin's author presents it in a video that also introduces Datasette's permissions model and links to the authentication documentation.
-- RScode is a port of VS Code 1.150.0 rebuilt as a native app in Rust on GPUI, with extensions running unchanged in VS Code's extension host on Bun. In a benchmark opening the VS Code 1.148.0 source, it reached a ready state in 1.9 s with 339 MiB peak RSS, against 12.6 s and 1956 MiB for VS Code and 2.7 s and 564 MiB for Zed, on the same Mac Studio with default settings.
-- The AI Hulud campaign, a variant of the Shai-Hulud worm, plants agent configuration files for Claude, Gemini and Cursor in repositories hijacked with stolen GitHub tokens. Opening such a folder triggers a 7 MB credential stealer, and about 385 repositories across roughly 50 accounts were affected as of the report, with the campaign still spreading.
-- GPT-6.3 Astra, generally available for about 48 hours, shows strong 2D and 3D animation and modeling ability; the author tested it on the prompt "Make the most AI-slop video you possibly can" and found it produced a convincing result.
+- Simon Willison's shot-scraper CLI gained a `video` command that records a website session from a YAML action sequence, designed so coding agents can write it after reading `--help` and produce videos of their work.
+- Supabase CLI v3 adds agentic debugging through read-only log access and database queries, targets the local stack by default, makes pg-delta the default schema diff engine, and introduces breaking changes that deployment pipelines must accommodate.
+- OpenAI launched Skydive, a computer-control interface for macOS in the ChatGPT desktop app that performs tasks by voice or text at speeds claimed to be over 10× faster than ChatGPT's existing computer use, built on the GPT-6 model family.
+- Anthropic introduced a model router for Claude Enterprise in beta, where Auto picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level from each new chat's first message.
+- Randal Olson's test of the Superpowers plugin on 42 Codex coding issues found solve rates fell on the strong models (Sol 65.5% to 54.8%, Terra 56.0% to 53.6%) and rose only on the weakest model (Luna 27.4% to 34.5%), while Sol's median cost per issue rose from $0.75 to $2.19.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
