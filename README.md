@@ -78,11 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-15)
 
-- OpenAI's Skydive makes realtime computer use 10x-26x faster: the model keeps watching the desktop as a live video stream while it acts, and voice goes straight in as audio tokens, which cuts the response time between seeing a change and clicking. On OSWorld 2.1, the same model went from about 11 minutes per task to about 2 at similar accuracy.
-- Robot planning now improves with each new frontier model, but execution still lags: controllers must be practiced on each robot's own body, since watching people or internet video does not solve reliable, fast execution.
-- Datasette gains an "extract columns" UI that refactors a denormalized table into a separate foreign-key relationship table, built over the sqlite-utils extract mechanism.
-- AccessMRF uses DuckDB-Wasm and Frozen DuckLake to run browser-based queries over 10 TB of US healthcare price transparency data, without server-side analytical infrastructure.
-- Sarah Drasner argues that AI has reduced the toolchain and binding friction that kept teams from targeting WebAssembly, while creating a need for fast, portable sandboxes for plugins, edge compute and agent-generated code.
+- OpenAI's Skydive makes realtime computer use 10x-26x faster: the model keeps watching the desktop as a live video stream while it acts, and voice goes straight in as audio tokens, which cuts the response time between seeing a change and clicking. On OSWorld 2.1, the same model went from about 11 minutes per task to about 2 at similar accuracy. A ChatGPT desktop feature built on it reportedly runs 17 times faster than OpenAI's existing voice offering, is available to Pro users, and uses a lot of tokens.
+- Gemini Decision 2 is released as a decision model that scores text, image, audio, video and PDF inputs natively, is reported frontier on the Artificial Analysis Decision Index and runs faster than Gemini Decision 1 at the same $0.10 per 1M input tokens.
+- Google's new Gemini agent handles tasks across Gmail, Calendar and the web in one conversation, flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia and South Korea.
+- Perplexity reports that collaborative multi-agent systems, where subtasks go to suitable models, beat whole-task routing: a 53.1% success rate at lower cost than hosted routers, with the stronger model leading and a warm prompt cache helping.
+- GitHub Copilot deprecates several models on December 14, 2026 (including Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Hydrogen, Grok 4.6) with suggested replacements, and Kimi K3 follows on December 18. Kimi K3.1 Pro is generally available in Copilot with usage-based billing.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
