@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-15)
+#### 📰 Tech Brief — latest digest (2026-12-16)
 
-- OpenAI's Skydive makes realtime computer use 10x-26x faster: the model keeps watching the desktop as a live video stream while it acts, and voice goes straight in as audio tokens, which cuts the response time between seeing a change and clicking. On OSWorld 2.1, the same model went from about 11 minutes per task to about 2 at similar accuracy. A ChatGPT desktop feature built on it reportedly runs 17 times faster than OpenAI's existing voice offering, is available to Pro users, and uses a lot of tokens.
-- Gemini Decision 2 is released as a decision model that scores text, image, audio, video and PDF inputs natively, is reported frontier on the Artificial Analysis Decision Index and runs faster than Gemini Decision 1 at the same $0.10 per 1M input tokens.
-- Google's new Gemini agent handles tasks across Gmail, Calendar and the web in one conversation, flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia and South Korea.
-- Perplexity reports that collaborative multi-agent systems, where subtasks go to suitable models, beat whole-task routing: a 53.1% success rate at lower cost than hosted routers, with the stronger model leading and a warm prompt cache helping.
-- GitHub Copilot deprecates several models on December 14, 2026 (including Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Hydrogen, Grok 4.6) with suggested replacements, and Kimi K3 follows on December 18. Kimi K3.1 Pro is generally available in Copilot with usage-based billing.
+- OpenAI describes how Deutsche Telekom uses its models and Codex to build the Magenta AI Assistant, which offers live translation so people can understand each other, not just hear each other.
+- A Latent Space roundup reports that a user fed four shredded documents (a W-9, a Social Security card, an invoice and a dog photo) through a P-4 cross-cut shredder and says GPT-6.3 Astra reassembled them from an overhead scan in about 20 minutes, without being told what the pages were.
+- GitHub secret scanning now detects Datadog v2 application keys and Siemens code tokens, with partner alerts sent to the issuer for public repositories and user alerts for the repository owner.
+- Secret scanning is expanding to VS Code Chat: in the VS Code 1.149 public preview, /security-review can use GitHub's secret detection model to find credentials without a recognizable format, such as passwords.
+- GitHub states that from January 29, 2027, secret scanning in security-review becomes generally available and runs by default in Copilot CLI, the Copilot app and VS Code Chat.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
