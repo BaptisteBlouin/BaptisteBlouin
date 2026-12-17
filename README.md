@@ -80,9 +80,9 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 
 - OpenAI describes how Deutsche Telekom uses its models and Codex to build the Magenta AI Assistant, which offers live translation so people can understand each other, not just hear each other.
 - A Latent Space roundup reports that a user fed four shredded documents (a W-9, a Social Security card, an invoice and a dog photo) through a P-4 cross-cut shredder and says GPT-6.3 Astra reassembled them from an overhead scan in about 20 minutes, without being told what the pages were.
-- GitHub secret scanning now detects Datadog v2 application keys and Siemens code tokens, with partner alerts sent to the issuer for public repositories and user alerts for the repository owner.
-- Secret scanning is expanding to VS Code Chat: in the VS Code 1.149 public preview, /security-review can use GitHub's secret detection model to find credentials without a recognizable format, such as passwords.
-- GitHub states that from January 29, 2027, secret scanning in security-review becomes generally available and runs by default in Copilot CLI, the Copilot app and VS Code Chat.
+- Anthropic and Arm are bringing the Model Hardware Standard (MHS), a specification that lets AI agents safely operate physical devices with per-device safety limits, to a wider range of equipment, now in research preview, with Arm helping extend it from single devices to large fleets
+- Cloudflare's Workers runtime gains OIDC bindings so that the OIDC token and the short-lived external credential never reach application code, addressing the leakage risk of credential-injecting egress proxies used by AI agents and sandboxes.
+- Cohere's Parse 5.1 expands document parsing from 9 to 80 languages, is several times faster than Parse 5.0, and costs $1.00 per 1,000 pages.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
