@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-16)
+#### 📰 Tech Brief — latest digest (2026-12-17)
 
-- OpenAI describes how Deutsche Telekom uses its models and Codex to build the Magenta AI Assistant, which offers live translation so people can understand each other, not just hear each other.
-- A Latent Space roundup reports that a user fed four shredded documents (a W-9, a Social Security card, an invoice and a dog photo) through a P-4 cross-cut shredder and says GPT-6.3 Astra reassembled them from an overhead scan in about 20 minutes, without being told what the pages were.
-- Anthropic and Arm are bringing the Model Hardware Standard (MHS), a specification that lets AI agents safely operate physical devices with per-device safety limits, to a wider range of equipment, now in research preview, with Arm helping extend it from single devices to large fleets
-- Cloudflare's Workers runtime gains OIDC bindings so that the OIDC token and the short-lived external credential never reach application code, addressing the leakage risk of credential-injecting egress proxies used by AI agents and sandboxes.
-- Cohere's Parse 5.1 expands document parsing from 9 to 80 languages, is several times faster than Parse 5.0, and costs $1.00 per 1,000 pages.
+- Google has launched Gemini Titanium, a cybersecurity model built with Wiz that can find software vulnerabilities, assess whether they are exploitable, run authorized penetration tests and propose patches; Google says it is the first Gemini model trained specifically for this.
+- Google's defender-access program, Fairwind, previously gave early access to Gemini 4 Argon and Carbon.
+- GitHub Copilot is now generally available inside Xcode 27.3, usable from Xcode's built-in coding assistant without a beta Xcode install, with all Copilot plans supported.
+- Cohere introduced North Code, an enterprise coding platform bundling coding agents, optional security review on every pull request and centralized governance, deployable in private environments; Cohere reports its engineers used it more than three times as much as their previous most-used coding tool.
+- Datasette Enrichments, which applies row-by-row transformations such as geocoding or regex extraction to tables, now lets a Datasette Agent suggest and configure enrichments.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
