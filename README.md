@@ -78,11 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-17)
 
-- Google has launched Gemini Titanium, a cybersecurity model built with Wiz that can find software vulnerabilities, assess whether they are exploitable, run authorized penetration tests and propose patches; Google says it is the first Gemini model trained specifically for this.
+- Google has launched Gemini Titanium, a frontier cybersecurity model built with Wiz that can find software vulnerabilities, assess whether they are exploitable, run authorized penetration tests and propose patches; Google says it is the first Gemini model trained specifically for this. In tests on Chrome's code, it found 5x more verified vulnerabilities than competing models in its class.
 - Google's defender-access program, Fairwind, previously gave early access to Gemini 4 Argon and Carbon.
-- GitHub Copilot is now generally available inside Xcode 27.3, usable from Xcode's built-in coding assistant without a beta Xcode install, with all Copilot plans supported.
-- Cohere introduced North Code, an enterprise coding platform bundling coding agents, optional security review on every pull request and centralized governance, deployable in private environments; Cohere reports its engineers used it more than three times as much as their previous most-used coding tool.
-- Datasette Enrichments, which applies row-by-row transformations such as geocoding or regex extraction to tables, now lets a Datasette Agent suggest and configure enrichments.
+- Mistral 5 Nano and Flash are previewed as open-weight models developed with NVIDIA; Nano is 95B parameters (7B active), runs on a single NVIDIA Hopper GPU, and has the industry's highest refusal rates for malicious tasks.
+- Meta released Muse Video 2 and Muse Image 2 for making and editing video and images, with clips up to 30 seconds that can use images, video or audio as references.
+- Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations; Duplex 1 can see, listen and talk at the same time and debuts at #1 on the Artificial Analysis Speech-to-Speech Index.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
