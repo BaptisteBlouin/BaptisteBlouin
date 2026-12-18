@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-17)
+#### 📰 Tech Brief — latest digest (2026-12-18)
 
-- Google has launched Gemini Titanium, a frontier cybersecurity model built with Wiz that can find software vulnerabilities, assess whether they are exploitable, run authorized penetration tests and propose patches; Google says it is the first Gemini model trained specifically for this. In tests on Chrome's code, it found 5x more verified vulnerabilities than competing models in its class.
-- Google's defender-access program, Fairwind, previously gave early access to Gemini 4 Argon and Carbon.
-- Mistral 5 Nano and Flash are previewed as open-weight models developed with NVIDIA; Nano is 95B parameters (7B active), runs on a single NVIDIA Hopper GPU, and has the industry's highest refusal rates for malicious tasks.
-- Meta released Muse Video 2 and Muse Image 2 for making and editing video and images, with clips up to 30 seconds that can use images, video or audio as references.
-- Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations; Duplex 1 can see, listen and talk at the same time and debuts at #1 on the Artificial Analysis Speech-to-Speech Index.
+- Anthropic announced Claude Conjectures, an 11-week campaign applying Claude agents to public genomic and protein data: about 2.3 million estimated research leads were generated, 60,000 were posted for human review, and 270 were manually curated for the study.
+- GitHub fixed a Copilot usage-metrics bug that counted VS Code agent edits twice; from reports dated December 11, 2026 each edit counts once under agent_edit, so overall loc_added_sum, loc_deleted_sum and user_initiated_interaction_count totals will drop.
+- GitHub's usage metrics API now exposes the last known Copilot app version per user (totals_by_copilot_app.last_known_app_version), useful for tracking rollouts and finding users on older versions; there is no backfill.
+- GitHub Copilot Fusion selects the model or combination of models per task at the effort level the user chooses, and GitHub reports 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.
+- GitHub also announced the Copilot SDK with decision models and programmatic tool calling, both in public preview, for building software factories that run agent workflows around the clock.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
