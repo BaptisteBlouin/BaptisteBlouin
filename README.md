@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-18)
+#### 📰 Tech Brief — latest digest (2026-12-19)
 
-- Anthropic announced Claude Conjectures, an 11-week campaign applying Claude agents to public genomic and protein data: about 2.3 million estimated research leads were generated, 60,000 were posted for human review, and 270 were manually curated for the study.
-- OpenAI reports that, excluding bulk workflows, the number of research design decisions made by Codex rose 16× from April to November, and it studies how human researchers oversee those agent-made decisions.
-- OpenAI and Etched report that its models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched hardware, reaching 97% of roofline in 28 hours, and improved prefill and decode performance of already optimized models on that hardware.
-- OpenAI released GPT-Live-1.2, a full-duplex voice model that can listen, speak and see at once with native live video and screen sharing; it is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT.
-- Meta released Muse Realtime Voice, a speech-to-speech model for voice agents that keeps the conversation going while a Muse text model or the developer's own agent handles work in the background.
+- OpenAI's GPT-Live-1.2 reportedly outperforms competing live models on benchmarks, following a flurry of releases from competitors in the past three days.
+- Google's Gemini 4 Live reported 0.39s time to first audio, over 3x faster than the previous 3.8 Live, with proactive video and optional higher reasoning effort.
+- Google's Gemini Live Duplex 1 debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9), and the production model Live 1 launched with 70+ languages and 2,000+ voices.
+- Thinking Machines' Inkling Interaction (410B total, 11.6B active parameters) can hold a conversation while coordinating tool calls and backend tasks, available as a free US playground preview with API access planned.
+- dbt argues that unstructured data such as call transcripts, support tickets and CRM interactions should be modeled, tested and governed inside the DAG alongside structured data.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
