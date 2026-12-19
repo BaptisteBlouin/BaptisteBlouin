@@ -79,10 +79,10 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 #### 📰 Tech Brief — latest digest (2026-12-18)
 
 - Anthropic announced Claude Conjectures, an 11-week campaign applying Claude agents to public genomic and protein data: about 2.3 million estimated research leads were generated, 60,000 were posted for human review, and 270 were manually curated for the study.
-- GitHub fixed a Copilot usage-metrics bug that counted VS Code agent edits twice; from reports dated December 11, 2026 each edit counts once under agent_edit, so overall loc_added_sum, loc_deleted_sum and user_initiated_interaction_count totals will drop.
-- GitHub's usage metrics API now exposes the last known Copilot app version per user (totals_by_copilot_app.last_known_app_version), useful for tracking rollouts and finding users on older versions; there is no backfill.
-- GitHub Copilot Fusion selects the model or combination of models per task at the effort level the user chooses, and GitHub reports 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.
-- GitHub also announced the Copilot SDK with decision models and programmatic tool calling, both in public preview, for building software factories that run agent workflows around the clock.
+- OpenAI reports that, excluding bulk workflows, the number of research design decisions made by Codex rose 16× from April to November, and it studies how human researchers oversee those agent-made decisions.
+- OpenAI and Etched report that its models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched hardware, reaching 97% of roofline in 28 hours, and improved prefill and decode performance of already optimized models on that hardware.
+- OpenAI released GPT-Live-1.2, a full-duplex voice model that can listen, speak and see at once with native live video and screen sharing; it is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT.
+- Meta released Muse Realtime Voice, a speech-to-speech model for voice agents that keeps the conversation going while a Muse text model or the developer's own agent handles work in the background.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
