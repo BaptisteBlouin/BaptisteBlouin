@@ -82,7 +82,7 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 - Google's Gemini 4 Live reported 0.39s time to first audio, over 3x faster than the previous 3.8 Live, with proactive video and optional higher reasoning effort.
 - Google's Gemini Live Duplex 1 debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9), and the production model Live 1 launched with 70+ languages and 2,000+ voices.
 - Thinking Machines' Inkling Interaction (410B total, 11.6B active parameters) can hold a conversation while coordinating tool calls and backend tasks, available as a free US playground preview with API access planned.
-- dbt argues that unstructured data such as call transcripts, support tickets and CRM interactions should be modeled, tested and governed inside the DAG alongside structured data.
+- Sebastian Raschka's roundup covers looped transformers, Qwen4 on the DGX Spark and the open-weight gap, collecting recent open-weight LLM releases and proprietary developments.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
