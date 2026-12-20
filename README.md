@@ -76,13 +76,9 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-19)
+#### 📰 Tech Brief — latest digest (2026-12-20)
 
-- OpenAI's GPT-Live-1.2 reportedly outperforms competing live models on benchmarks, following a flurry of releases from competitors in the past three days.
-- Google's Gemini 4 Live reported 0.39s time to first audio, over 3x faster than the previous 3.8 Live, with proactive video and optional higher reasoning effort.
-- Google's Gemini Live Duplex 1 debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9), and the production model Live 1 launched with 70+ languages and 2,000+ voices.
-- Thinking Machines' Inkling Interaction (410B total, 11.6B active parameters) can hold a conversation while coordinating tool calls and backend tasks, available as a free US playground preview with API access planned.
-- Sebastian Raschka's roundup covers looped transformers, Qwen4 on the DGX Spark and the open-weight gap, collecting recent open-weight LLM releases and proprietary developments.
+- A behind-the-scenes post explains how datasette.io runs on top of Datasette, including the new Advent calendar and how the video transcript pages are built with MacWhisper and Claude Code. It also covers the "Baked Data" architectural pattern used for the site.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
