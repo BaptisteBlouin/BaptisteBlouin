@@ -79,6 +79,7 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 #### 📰 Tech Brief — latest digest (2026-12-20)
 
 - A behind-the-scenes post explains how datasette.io runs on top of Datasette, including the new Advent calendar and how the video transcript pages are built with MacWhisper and Claude Code. It also covers the "Baked Data" architectural pattern used for the site.
+- Datasette Lite now runs as a reusable Web Component: a new `datasette-lite` npm package lets you install it with npm or load it from a CDN. It runs Datasette in the browser via Pyodide and WebAssembly, and a configuration tool generates copy-paste HTML to embed it and display your own data.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
