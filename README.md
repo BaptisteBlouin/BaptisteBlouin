@@ -76,10 +76,10 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-20)
+#### 📰 Tech Brief — latest digest (2026-12-21)
 
-- A behind-the-scenes post explains how datasette.io runs on top of Datasette, including the new Advent calendar and how the video transcript pages are built with MacWhisper and Claude Code. It also covers the "Baked Data" architectural pattern used for the site.
-- Datasette Lite now runs as a reusable Web Component: a new `datasette-lite` npm package lets you install it with npm or load it from a CDN. It runs Datasette in the browser via Pyodide and WebAssembly, and a configuration tool generates copy-paste HTML to embed it and display your own data.
+- GitHub now offers a code_scanning_analysis webhook that fires a completed event when a SARIF upload finishes processing, whether it succeeds or fails, so integrations no longer need to poll the API. On success the payload links to the resulting analyses; on failure it carries sanitized error messages, and for uploads from GitHub Actions it includes workflow run details to match the upload to its run. It is in public preview on GitHub.com.
+- A Data Engineering Weekly archive piece revisits how AI-generated pipelines change the work: it argues the irreducible part of data engineering was always meaning rather than data movement, and that the ETL framework was never built to capture meaning.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
