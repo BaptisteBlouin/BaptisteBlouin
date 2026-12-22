@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-21)
+#### 📰 Tech Brief — latest digest (2026-12-22)
 
-- GitHub now offers a code_scanning_analysis webhook that fires a completed event when a SARIF upload finishes processing, whether it succeeds or fails, so integrations no longer need to poll the API. On success the payload links to the resulting analyses; on failure it carries sanitized error messages, and for uploads from GitHub Actions it includes workflow run details to match the upload to its run. It is in public preview on GitHub.com.
-- Docker Sandboxes runs the same microVM locally and in the cloud, so an agent session can stay in its isolated environment: inner-loop work with diff review fits a laptop, while long-running delegated jobs (up to 24 hours, many machines at once) fit the cloud, and `sbx move` transfers a sandbox between them.
-- A Docker guide on sandboxing Claude Code recommends a microVM with its own kernel so Claude Code can run unattended with `--dangerously-skip-permissions` while staying isolated from the host.
-- Kubernetes v1.38 graduates kubectl user preferences (kuberc) to stable, letting each user opt into aliases, preset flags and safer behaviour without breaking shared scripts.
-- AWS CloudFormation supports stack aliases, so a stack can be renamed without deleting its resources, with both names working during migration and no extra cost.
+- Anthropic released Claude Opus 5.6 and Sonnet 5.6, with both keeping their predecessors' prices.
+- Opus 5.6 (max) scores 65 on the Artificial Analysis Intelligence Index, up 3 points from Fable 5.2 and up 10 points from Opus 5.5.
+- At low effort, Opus 5.6 scores 59 at about $1.42 per task, above Opus 5.5 at max (55 at $12.22 per task).
+- The release comes days after Anthropic announced it will block research on LLM pretraining in its next Opus model, citing risks around compute multipliers.
+- Sebastian Raschka argues it is still worth learning to code, noting he uses coding agents himself and that reading others' code (for example, a few lines implementing an attention sink) can explain more than a figure or text.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
