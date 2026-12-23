@@ -76,13 +76,13 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-22)
+#### 📰 Tech Brief — latest digest (2026-12-23)
 
-- OpenAI released GPT-6.3 Astra, which brings significant improvements in financial reasoning and judgment and was trained to use financial search tools more effectively.
-- Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at flat API prices, with both keeping their predecessors' prices.
-- Opus 5.6 (max) scores 65 on the Artificial Analysis Intelligence Index, up 3 points from Fable 5.2 and up 10 points from Opus 5.5.
-- At low effort, Opus 5.6 scores 59 at about $1.42 per task, above Opus 5.5 at max (55 at $12.22 per task).
-- Anthropic also announced it will block research on LLM pretraining in its next Opus model, citing risks around compute multipliers.
+- Anthropic's Boris Cherny says Claude wrote a low single-digit percentage of merged code at Anthropic when Claude Code launched in February 2025, and more than 80% fifteen months later, now nearly 100%. He reports he has not written a line by hand in over a year, and the Claude Code team gave up long-term roadmapping in favor of iterating on a shorter cycle.
+- Micro1 announced it acquired OpenHands, the open-source coding agent formerly OpenDevin, for over $100M including retention packages; micro1 was already one of OpenHands' largest customers, using its agent runs to build training environments and evals for labs.
+- The llm-anthropic 0.32 plugin adds support for claude-opus-5.6 and claude-sonnet-5.6.
+- Datasette-export-database 0.3a3 fixes a bug where exporting a database with a malicious filename could trigger code execution.
+- The asgi-gzip 0.4 release catches up to Starlette's current gzip implementation, including running compression for large responses in a thread (except on Pyodide, which lacks extra threads).
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
