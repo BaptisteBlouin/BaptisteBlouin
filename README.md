@@ -78,11 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-22)
 
-- Anthropic released Claude Opus 5.6 and Sonnet 5.6, with both keeping their predecessors' prices.
+- OpenAI released GPT-6.3 Astra, which brings significant improvements in financial reasoning and judgment and was trained to use financial search tools more effectively.
+- Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at flat API prices, with both keeping their predecessors' prices.
 - Opus 5.6 (max) scores 65 on the Artificial Analysis Intelligence Index, up 3 points from Fable 5.2 and up 10 points from Opus 5.5.
 - At low effort, Opus 5.6 scores 59 at about $1.42 per task, above Opus 5.5 at max (55 at $12.22 per task).
-- The release comes days after Anthropic announced it will block research on LLM pretraining in its next Opus model, citing risks around compute multipliers.
-- Sebastian Raschka argues it is still worth learning to code, noting he uses coding agents himself and that reading others' code (for example, a few lines implementing an attention sink) can explain more than a figure or text.
+- Anthropic also announced it will block research on LLM pretraining in its next Opus model, citing risks around compute multipliers.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
