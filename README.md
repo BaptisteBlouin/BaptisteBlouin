@@ -82,6 +82,7 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 - Devin Local sessions now start when connected to a Windows host over Remote SSH, and files or images attached to answers to Devin Local questions now reach the agent.
 - Reject File and Reject all in the editor review bar now revert only the agent's changes and keep the user's own edits on other lines.
 - The editor review bar now covers only the active Devin Local session rather than files edited by other Local sessions in the same window.
+- Grok 4.8: SpaceXSI will release a beta of its 1.8T looped model shortly after Christmas, which far outperformed the 1.7T unlooped model; a 3.6T looped model has started training, with about 20 days to completion.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
