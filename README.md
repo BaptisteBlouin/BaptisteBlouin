@@ -76,13 +76,12 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-28)
+#### 📰 Tech Brief — latest digest (2026-12-29)
 
-- Nvidia plans to develop its own open foundation models close to leading proprietary LLM capabilities, while keeping its hardware and renting it out.
-- Safe Superintelligence is filing trademarks for SaaS and AI-as-a-service offerings, suggesting preparation for a commercial product, though no launch is confirmed.
-- Ant Group released Ling-3.3-flash, an open-source multimodal model with a 1M-token context window aimed at AI agents.
-- Google testers spotted routing to a newer Gemini 4 Neon model, though Google has not confirmed anything.
-- Researchers found Llama 3.3 70B's activations separate concealed knowledge from uncertainty; removing a hiding-related direction raised correct answers on incentivized trivia from 1.9% to 63.3%.
+- Developer sentiment toward Anthropic has turned sharply negative, with a "#deClaude" movement loud enough to become a headline story, even as Anthropic's stock passed a $2 trillion market cap and its Opus/Sonnet 5.6 models are described as the current state of the art.
+- The same newsletter notes that a previous swing in social sentiment toward Anthropic in late 2025 preceded a large valuation rise, so the editors treat the shift as worth watching, though social media is often a weak signal.
+- The DuckDB Korea community is expanding its 2027 roadmap, with weekly meetups, quarterly workshops and semi-annual conferences, after a first DuckDB Korea Conference in March 2026 that drew about 50 practitioners.
+- The community's 2027 plan is built as a three-tier pipeline to grow participation from casual attendees to contributors.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
