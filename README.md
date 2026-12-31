@@ -76,13 +76,11 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2026-12-30)
+#### 📰 Tech Brief — latest digest (2026-12-31)
 
-- Google reports that an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, exploiting a vulnerability involving an employee credential. Google has not said what code was accessed or whether model weights were obtained; if they were, the attacker could potentially modify them to remove safeguards. Helen Toner says that if the weights were not stolen, Google should make that clear immediately.
-- Meta's Muse Spark Open (MXFP4, 816B parameters with about 42B active per token) decodes faster on 8x AMD MI350X with TLX kernels: time per output token is 19 to 61% lower than stock SGLang 1.0.0 at batch sizes 1 to 64 (median of 3 runs).
-- vLLM-Router can now schedule a coding agent's whole multi-turn session as one program, which is agent-aware scheduling for inference clusters.
-- Simon Willison's year-end notes cover Claude 5.6 Sonnet and Opus, and GPT-6.3 Astra, which he says is strong at video creation and 3D modeling.
-- Moore Threads' S180 claims 57.6 TFLOPS theoretical FP32 and 920 TFLOPS dense FP4 for AI, with 96GB of VRAM.
+- Alibaba ships Qwen Image 3.5, which ranks as the third-best image model behind OpenAI and MAI, alongside Qwen Audio 4, which ranks as the top text-to-speech model globally ahead of Mistral Voxtral, Fish Audio, and ElevenLabs v4.
+- Alibaba releases Qwen Image 3.5 and Qwen Audio 4 without open weights by default, and provides no training details.
+- Developers inspecting recent macOS builds of Claude Desktop (versions 20.3155.2 and 20.10192.1) identify additional device fingerprinting following the prior removal of Umber Finch.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
