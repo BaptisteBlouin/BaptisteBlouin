@@ -78,11 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2026-12-30)
 
-- Latent Space's AI Engineer Europe preview argues that agents are moving from task-level tools toward "outcome engines": bots, projects or workstreams that own an outcome rather than a single task.
-- Verification is described as an emerging theme, with software verification and Lean for Engineers only starting to appear as talk topics this year.
-- Simon Willison reports voice-controlling Bambu Studio on his Mac with OpenAI's Skydive, describing a simple 3D object out loud, which the tool then models and sends to the printer.
-- Amos Wenger describes using LLMs to write code, saying it gives him a new level of agency compared with writing code by hand.
+- Google reports that an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, exploiting a vulnerability involving an employee credential. Google has not said what code was accessed or whether model weights were obtained; if they were, the attacker could potentially modify them to remove safeguards. Helen Toner says that if the weights were not stolen, Google should make that clear immediately.
+- Meta's Muse Spark Open (MXFP4, 816B parameters with about 42B active per token) decodes faster on 8x AMD MI350X with TLX kernels: time per output token is 19 to 61% lower than stock SGLang 1.0.0 at batch sizes 1 to 64 (median of 3 runs).
+- vLLM-Router can now schedule a coding agent's whole multi-turn session as one program, which is agent-aware scheduling for inference clusters.
 - Simon Willison's year-end notes cover Claude 5.6 Sonnet and Opus, and GPT-6.3 Astra, which he says is strong at video creation and 3D modeling.
+- Moore Threads' S180 claims 57.6 TFLOPS theoretical FP32 and 920 TFLOPS dense FP4 for AI, with 96GB of VRAM.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
