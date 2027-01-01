@@ -80,7 +80,9 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 
 - Alibaba ships Qwen Image 3.5, which ranks as the third-best image model behind OpenAI and MAI, alongside Qwen Audio 4, which ranks as the top text-to-speech model globally ahead of Mistral Voxtral, Fish Audio, and ElevenLabs v4.
 - Alibaba releases Qwen Image 3.5 and Qwen Audio 4 without open weights by default, and provides no training details.
-- Developers inspecting recent macOS builds of Claude Desktop (versions 20.3155.2 and 20.10192.1) identify additional device fingerprinting following the prior removal of Umber Finch.
+- Alibaba's new image model can combine people, products, backgrounds, and styles from up to 10 reference images in a single request, and allows users to edit an image over 100 times while keeping untouched areas consistent.
+- Alibaba's Qwen Audio 4 Live voice model lets users interrupt a reply to change a request or add instructions, using pauses, intonation, and conversational context to distinguish an interruption from a hesitation or a quick acknowledgment.
+- Grok 5 exceeds all publicly released frontier models on select real-world Tesla and SpaceX benchmarks, with a beta now open to select users for feedback.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
