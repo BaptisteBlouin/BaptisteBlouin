@@ -78,11 +78,11 @@ A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tec
 <!-- TECH-BRIEF:START -->
 #### 📰 Tech Brief — latest digest (2027-01-01)
 
-- SpaceX Super Intelligence announces Grok 5, a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens using 220,000 NVIDIA GPUs in 11 days.
-- Grok 5 jumps 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, placing it in Gemini 4 Neon territory and ranking #3 overall on SemiAnalysis GDPx.
-- Independent evaluations place Grok 5 at #2 on Mercor APEX-Agents 1.1 with an 84% score, and #1 on FrontierRSI across 24 AI research tasks.
-- SpaceX states that Grok 5 is built using a new C++ training stack and achieves high real-world performance on internal SpaceX and Tesla engineering benchmarks.
-- Unkernel is a new project that compiles a real Linux kernel to WebAssembly, handling system calls directly as native WASM instead of emulating an entire computer.
+- SpaceX Super Intelligence announced Grok 5, a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens using 220,000 NVIDIA GPUs in 11 days.
+- Grok 5 jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, placing it in Gemini 4 Neon territory and ranking #3 overall on SemiAnalysis GDPx.
+- Independent evaluations placed Grok 5 at #2 on Mercor APEX-Agents 1.1 with an 84% score, and #1 on FrontierRSI across 24 AI research tasks, and the model is built for hard problems in engineering, math, and science.
+- SpaceX stated that Grok 5 is built using a new C++ training stack and achieves high real-world performance on internal SpaceX and Tesla engineering benchmarks.
+- River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters built by a team of four in about 60 days.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
