@@ -76,13 +76,11 @@ litellm · LangGraph · Langfuse · RAG / GraphRAG / RAPTOR · Hybrid Search (BM
 A daily AI/ML · DevOps · Cloud digest I generate automatically from my own tech-watch — no human in the loop.
 
 <!-- TECH-BRIEF:START -->
-#### 📰 Tech Brief — latest digest (2027-01-01)
+#### 📰 Tech Brief — latest digest (2027-01-02)
 
-- SpaceX Super Intelligence announced Grok 5, a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens using 220,000 NVIDIA GPUs in 11 days.
-- Grok 5 jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, placing it in Gemini 4 Neon territory and ranking #3 overall on SemiAnalysis GDPx.
-- Independent evaluations placed Grok 5 at #2 on Mercor APEX-Agents 1.1 with an 84% score, and #1 on FrontierRSI across 24 AI research tasks, and the model is built for hard problems in engineering, math, and science.
-- SpaceX stated that Grok 5 is built using a new C++ training stack and achieves high real-world performance on internal SpaceX and Tesla engineering benchmarks.
-- River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters built by a team of four in about 60 days.
+- Imagination-class models render almost everything trivial in programming, as coding agents and imagination-capable systems make building software tasks straightforward.
+- The year 2026 marked a major shift where agents operate as tools in a continuous loop, and software development practices transformed to a point where writing 95% of code via AI is commonplace.
+- AI labs established a viable business model centered heavily around code generation, driving substantial commercial growth and altering the economics of software engineering.
 
 ➡️ **[Full digest & archive](https://github.com/BaptisteBlouin/tech-brief)** · updated twice a day, no human in the loop.
 <!-- TECH-BRIEF:END -->
